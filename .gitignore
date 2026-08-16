@@ -1,0 +1,11 @@
+# Credentials — never commit your MediaFire password
+config.json
+
+# Runtime state
+upload_log.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
